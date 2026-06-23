@@ -1,0 +1,8 @@
+# Toolchain requirements for STM32AI NanoEdge AI Vibration Monitoring Demo
+# Note: This is an embedded C/C++ project built with STM32CubeIDE. 
+# No Python packages are required to run this project on the MCU.
+
+# IDE & Compiler requirements:
+# - STM32CubeIDE >= v1.8.0
+# - GNU Arm Embedded Toolchain (gcc-arm-none-eabi) >= v10.3
+# - STM32Cube firmware package for STM32L5 series >= v1.4.0

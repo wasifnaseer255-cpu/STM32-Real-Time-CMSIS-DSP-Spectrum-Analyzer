@@ -1,0 +1,41 @@
+# STM32 Build and IDE Files
+Debug/
+Release/
+bin/
+obj/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+*.su
+*.dwo
+
+# STM32CubeIDE / Eclipse settings
+.settings/
+.launches/
+*.launch
+*.local
+
+# Keil / IAR Project files (if any)
+*.dep
+*.bak
+*.uvguix.*
+*.uvoptx
+*.crf
+*.lnp
+*.axf
+*.htm
+*.dep
+*.build_log.htm
+*.map
+*.lst
+*.i
+
+# OS and User-specific Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
